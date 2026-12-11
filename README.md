@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/accesskit) as the `accesskit` feature (`import mcpplibs.mwrap.accesskit;`). This repository and its published packages stay as they are and get no new releases.
+
 # accesskit
 
 > AccessKit's C bindings through a C++23 module: one accessibility tree, served to every platform's assistive technology.
