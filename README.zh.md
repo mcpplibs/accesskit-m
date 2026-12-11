@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/accesskit) 中作为 `accesskit` feature 统一维护（`import mcpplibs.mwrap.accesskit;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # accesskit
 
 > 用 C++23 模块使用 AccessKit 的 C 绑定：一棵无障碍树，交给各平台的辅助技术。
